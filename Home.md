@@ -4,24 +4,24 @@ Leaflet.Toolbar supplies two toolbar styles out of the box: popup-style toolbars
 
 ## L.Toolbar.Control
 ```javascript
-new L.Toolbar.Control(
+new L.Toolbar.Control({
     position: 'topleft',
     actions: [
         MyToolbarAction1,
         MyToolbarAction2
     ]
-).addTo(map);
+}).addTo(map);
 ```
 
 ## L.Toolbar.Popup
 ```javascript
 shape.on('click', function(event) {
-    new L.Toolbar.Popup(event.latlng,
+    new L.Toolbar.Popup(event.latlng, {
         actions: [
             MyToolbarAction3,
             MyToolbarAction4
         ]
-    ).addTo(map, shape);
+    }).addTo(map, shape);
 });
 ```
 
@@ -30,7 +30,7 @@ Popup controls can be useful when you want to enable users to edit a feature on 
 #### Creation
 |    Constructor    | Description | 
 | ----------------- | ----------- |
-| `L.Toolbar.Popup(<LatLng> latlng, <ToolbarAction[]>, actions, <ToolbarOptions> options)`  | Creates a popup toolbar with the specified actions and options. Toolbar will appear at the specified `latlng` when added to the map.
+| `L.Toolbar.Popup(<LatLng> latlng, <ToolbarOptions> options)`  | Creates a popup toolbar with the specified actions and options. Toolbar will appear at the specified `latlng` when added to the map.
 
 #### Methods
 | Method | Returns | Description |
@@ -42,6 +42,7 @@ Popup controls can be useful when you want to enable users to edit a feature on 
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
 | `className` | `String` | `''` | Class to be added to the `<ul>` element containing the toolbar's icons. |
+| `actions` | `ToolbarAction[]` | `[]` | Array of actions to be exposed to the user in the toolbar. |
 
 
 
