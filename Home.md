@@ -13,6 +13,18 @@ new L.Toolbar.Control({
 }).addTo(map);
 ```
 
+Control toolbars are useful for actions which alter the state of the entire map and/or actions which should be exposed to the user regardless of which region of the map is visible.
+
+#### Creation
+|    Constructor    | Description | 
+| ----------------- | ----------- |
+| `L.Toolbar.Control(<ToolbarOptions> options)`  | Creates a control toolbar with the specified actions and options. The toolbar will appear when it is added to the map using `map.addLayer` or `toolbar.addTo`. |
+
+#### Methods
+| Method | Returns | Description |
+| ------ | ------- | ----------- |
+| `addTo(<Map> map, ...)` | this | Opens the toolbar on the map. The `map` *and any other arguments called with `#addTo`* will be passed to the constructor for each action in the toolbar. |
+
 ## L.Toolbar.Popup
 ```javascript
 shape.on('click', function(event) {
@@ -43,6 +55,7 @@ Popup controls can be useful when you want to enable users to edit a feature on 
 | ------ | ---- | ------- | ----------- |
 | `className` | `String` | `''` | Class to be added to the `<ul>` element containing the toolbar's icons. |
 | `actions` | `ToolbarAction[]` | `[]` | Array of actions to be exposed to the user in the toolbar. |
+| `position` | `String` | `topright` | Where in the map pane to display the control toolbar.  Only applies to instances of `L.Toolbar.Control`.  See [control positions](http://leafletjs.com/reference.html#control-positions) for permissible values.
 
 
 
