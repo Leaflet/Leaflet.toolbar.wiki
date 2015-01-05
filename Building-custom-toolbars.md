@@ -2,6 +2,8 @@ Leaflet.Toolbar is designed to be easily extended.
 
 Library and plugin designers may want to provide application developers with simple toolbars exposing their plugins to users. Leaflet.Toolbar makes this as easy as subclassing `L.Toolbar.Control` or `L.Toolbar.Popup`.
 
+Note that toolbar actions should subclass `L.ToolbarAction`, which provides defaults for the action's sub-toolbar and toolbar icon and includes private methods for constructing the toolbar icon.
+
 For example, the toolbar for `Leaflet.draw` can be defined as an extension of `L.Toolbar.Control`:
 ```javascript
 L.DrawToolbar = L.Toolbar.Control.extend({
