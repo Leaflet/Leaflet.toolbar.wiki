@@ -10,4 +10,4 @@ Leaflet.Toolbar provides default styles for control-style and popup-style toolba
 
 ### Actions
 
-Toolbars are expressed in HTML as `<ul>'s. Each toolbar action corresponds to a `<li>` containing an `<a>` element. The `<a>` element is given the `leaflet-toolbar-icon` class, and the default styling is applied to this class.
+Toolbars are expressed in HTML as `<ul>`'s. Each toolbar action corresponds to a `<li>` containing an `<a>` element. The `<a>` element is given the `leaflet-toolbar-icon` class, and the default styling is applied to this class.
