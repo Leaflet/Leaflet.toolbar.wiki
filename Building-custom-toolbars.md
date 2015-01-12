@@ -33,7 +33,7 @@ new L.DrawToolbar({ actions: [L.Draw.Marker]} ).addTo(map); // only allow users 
 
 ### Examples
 
-See [`Leaflet.draw`]() and [`Leaflet.DistortableImage`](https://github.com/publiclab/Leaflet.DistortableImage), as well as the [`examples`](https://github.com/manleyjster/Leaflet.Toolbar/tree/master/examples) directory of `Leaflet.Toolbar`.
+See [`Leaflet.draw`]() and [`Leaflet.DistortableImage`](https://github.com/publiclab/Leaflet.DistortableImage), as well as the [`examples`](https://github.com/Leaflet/Leaflet.toolbar/tree/master/examples) directory of `Leaflet.Toolbar`.
 
 ### L.Toolbar
 
