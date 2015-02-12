@@ -57,6 +57,20 @@ Popup controls can be useful when you want to enable users to edit a feature on 
 | `actions` | `ToolbarAction[]` | `[]` | Array of actions to be exposed to the user in the toolbar. |
 | `position` | `String` | `topright` | Where in the map pane to display the control toolbar.  Only applies to instances of `L.Toolbar.Control`.  See [control positions](http://leafletjs.com/reference.html#control-positions) for permissible values.
 
+## Adding and removing toolbars
+
+Toolbars can be added to and removed from the map in much the same way as feature layers:
+```javascript
+var toolbar = new L.Toolbar.Control(); // empty toolbar
+
+/* Add the toolbar to the map. */
+toolbar.addTo(map); // preferred
+map.addLayer(toolbar); // also an option
+
+/* Remove the toolbar. */
+map.removeLayer(toolbar);
+```
+
 ## L.ToolbarAction
 
 `L.ToolbarAction` is a lot like `L.Handler`, except that, behind the scenes, it takes care of all the grunt work of creating an icon for your action and attaching and detaching click handlers. All actions to be exposed to the user via a Leaflet.Toolbar toolbar must extend `L.ToolbarAction`.  No exceptions.
