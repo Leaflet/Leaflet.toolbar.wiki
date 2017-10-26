@@ -1,6 +1,6 @@
-Leaflet.Toolbar makes it easy for developers to enable users to interact with Leaflet maps and layers.
+Leaflet.toolbar makes it easy for developers to enable users to interact with Leaflet maps and layers.
 
-Leaflet.Toolbar supplies two toolbar styles out of the box: popup-style toolbars fixed to a point on the map (`LeafletToolbar.Popup`), and control-style toolbars fixed in relation to the map pane (`LeafletToolbar.Control`).
+Leaflet.toolbar supplies two toolbar styles out of the box: popup-style toolbars fixed to a point on the map (`LeafletToolbar.Popup`), and control-style toolbars fixed in relation to the map pane (`LeafletToolbar.Control`).
 
 ## LeafletToolbar.Control
 ```javascript
@@ -73,7 +73,13 @@ map.removeLayer(toolbar);
 
 ## LeafletToolbar.ToolbarAction
 
+[leaflet-draw-toolbar]: https://github.com/justinmanley/leaflet-draw-toolbar
+[DrawAction#fromHandler]: https://github.com/justinmanley/leaflet-draw-toolbar/blob/master/src/draw/DrawAction.js
+[EditAction#fromHandler]: https://github.com/justinmanley/leaflet-draw-toolbar/blob/master/src/edit/EditAction.js
+
 `LeafletToolbar.ToolbarAction` is a lot like `L.Handler`, except that, behind the scenes, it takes care of all the grunt work of creating an icon for your action and attaching and detaching click handlers. All actions to be exposed to the user via a Leaflet.toolbar toolbar must extend `LeafletToolbar.ToolbarAction`.  No exceptions.
+
+Existing `L.Handler` actions can be wrapped in a `LeafletToolbar.ToolbarAction` for use in a Leaflet.toolbar toolbar. See the [leaflet-draw-toolbar] repository for examples of this, particularly [DrawAction#fromHandler] and [EditAction#fromHandler].
 
 #### Creation
 |    Constructor    | Description | 
