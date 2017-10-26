@@ -1,10 +1,10 @@
 Leaflet.Toolbar makes it easy for developers to enable users to interact with Leaflet maps and layers.
 
-Leaflet.Toolbar supplies two toolbar styles out of the box: popup-style toolbars fixed to a point on the map (`L.Toolbar.Popup`), and control-style toolbars fixed in relation to the map pane (`L.Toolbar.Control`).
+Leaflet.Toolbar supplies two toolbar styles out of the box: popup-style toolbars fixed to a point on the map (`LeafletToolbar.Popup`), and control-style toolbars fixed in relation to the map pane (`LeafletToolbar.Control`).
 
-## L.Toolbar.Control
+## LeafletToolbar.Control
 ```javascript
-new L.Toolbar.Control({
+new LeafletToolbar.Control({
     position: 'topleft',
     actions: [
         MyToolbarAction1,
@@ -18,17 +18,17 @@ Control toolbars are useful for actions which alter the state of the entire map 
 #### Creation
 |    Constructor    | Description | 
 | ----------------- | ----------- |
-| `L.Toolbar.Control(<ToolbarOptions> options)`  | Creates a control toolbar with the specified actions and options. The toolbar will appear when it is added to the map using `map.addLayer` or `toolbar.addTo`. |
+| `LeafletToolbar.Control(<ToolbarOptions> options)`  | Creates a control toolbar with the specified actions and options. The toolbar will appear when it is added to the map using `map.addLayer` or `toolbar.addTo`. |
 
 #### Methods
 | Method | Returns | Description |
 | ------ | ------- | ----------- |
 | `addTo(<Map> map, ...)` | this | Opens the toolbar on the map. The `map` *and any other arguments called with `#addTo`* will be passed to the constructor for each action in the toolbar. |
 
-## L.Toolbar.Popup
+## LeafletToolbar.Popup
 ```javascript
 shape.on('click', function(event) {
-    new L.Toolbar.Popup(event.latlng, {
+    new LeafletToolbar.Popup(event.latlng, {
         actions: [
             MyToolbarAction3,
             MyToolbarAction4
@@ -42,7 +42,7 @@ Popup controls can be useful when you want to enable users to edit a feature on 
 #### Creation
 |    Constructor    | Description | 
 | ----------------- | ----------- |
-| `L.Toolbar.Popup(<LatLng> latlng, <ToolbarOptions> options)`  | Creates a popup toolbar with the specified actions and options. Toolbar will appear at the specified `latlng` when added to the map.
+| `LeafletToolbar.Popup(<LatLng> latlng, <ToolbarOptions> options)`  | Creates a popup toolbar with the specified actions and options. Toolbar will appear at the specified `latlng` when added to the map.
 
 #### Methods
 | Method | Returns | Description |
@@ -55,13 +55,13 @@ Popup controls can be useful when you want to enable users to edit a feature on 
 | ------ | ---- | ------- | ----------- |
 | `className` | `String` | `''` | Class to be added to the `<ul>` element containing the toolbar's icons. |
 | `actions` | `ToolbarAction[]` | `[]` | Array of actions to be exposed to the user in the toolbar. |
-| `position` | `String` | `topright` | Where in the map pane to display the control toolbar.  Only applies to instances of `L.Toolbar.Control`.  See [control positions](http://leafletjs.com/reference.html#control-positions) for permissible values.
+| `position` | `String` | `topright` | Where in the map pane to display the control toolbar.  Only applies to instances of `LeafletToolbar.Control`.  See [control positions](http://leafletjs.com/reference.html#control-positions) for permissible values.
 
 ## Adding and removing toolbars
 
 Toolbars can be added to and removed from the map in much the same way as feature layers:
 ```javascript
-var toolbar = new L.Toolbar.Control(); // empty toolbar
+var toolbar = new LeafletToolbar.Control(); // empty toolbar
 
 /* Add the toolbar to the map. */
 toolbar.addTo(map); // preferred
@@ -71,14 +71,14 @@ map.addLayer(toolbar); // also an option
 map.removeLayer(toolbar);
 ```
 
-## L.ToolbarAction
+## LeafletToolbar.ToolbarAction
 
-`L.ToolbarAction` is a lot like `L.Handler`, except that, behind the scenes, it takes care of all the grunt work of creating an icon for your action and attaching and detaching click handlers. All actions to be exposed to the user via a Leaflet.Toolbar toolbar must extend `L.ToolbarAction`.  No exceptions.
+`LeafletToolbar.ToolbarAction` is a lot like `L.Handler`, except that, behind the scenes, it takes care of all the grunt work of creating an icon for your action and attaching and detaching click handlers. All actions to be exposed to the user via a Leaflet.toolbar toolbar must extend `LeafletToolbar.ToolbarAction`.  No exceptions.
 
 #### Creation
 |    Constructor    | Description | 
 | ----------------- | ----------- |
-| `L.ToolbarAction(<ToolbarActionOptions> options)` | Creates a toolbar action. |
+| `LeafletToolbar.ToolbarAction(<ToolbarActionOptions> options)` | Creates a toolbar action. |
 
 
 #### Methods
