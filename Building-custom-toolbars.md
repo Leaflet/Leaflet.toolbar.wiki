@@ -1,4 +1,4 @@
-[leaflet-draw-toolbar]: https://github.com/justinmanley/leaflet-draw-toolbar
+[`leaflet-draw-toolbar`]: https://github.com/justinmanley/leaflet-draw-toolbar
 
 Leaflet.Toolbar is designed to be easily extended.
 
@@ -6,7 +6,7 @@ Library and plugin designers may want to provide application developers with sim
 
 Note that toolbar actions should subclass `LeafletToolbar.ToolbarAction`, which provides defaults for the action's sub-toolbar and toolbar icon and includes private methods for constructing the toolbar icon.
 
-When application developers using [`leaflet-draw-toolbar`]() create a toolbar to expose drawing functionality to users, they need only write
+When application developers using [`leaflet-draw-toolbar`] create a toolbar to expose drawing functionality to users, they need only write
 ```javascript
 new LeafletToolbar.DrawToolbar().addTo(map);
 ```
@@ -19,7 +19,7 @@ new LeafletToolbar.DrawToolbar({ actions: [LeafletToolbar.DrawAction.Marker]} ).
 
 ### Examples
 
-See [`leaflet-draw-toolbar`]() and [`Leaflet.DistortableImage`](https://github.com/publiclab/Leaflet.DistortableImage), as well as the [`examples`](https://github.com/Leaflet/Leaflet.toolbar/tree/master/examples) directory of `Leaflet.Toolbar`.
+See [`leaflet-draw-toolbar`] and [`Leaflet.DistortableImage`](https://github.com/publiclab/Leaflet.DistortableImage), as well as the [`examples`](https://github.com/Leaflet/Leaflet.toolbar/tree/master/examples) directory of `Leaflet.Toolbar`.
 
 ### LeafletToolbar.Toolbar
 
