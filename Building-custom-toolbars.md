@@ -1,12 +1,12 @@
 [`leaflet-draw-toolbar`]: https://github.com/justinmanley/leaflet-draw-toolbar
 
-Leaflet.Toolbar is designed to be easily extended.
+Leaflet.toolbar is designed to be easily extended.
 
-Library and plugin designers may want to provide application developers with simple toolbars exposing their plugins to users. Leaflet.Toolbar makes this as easy as subclassing `LeafletToolbar.Control` or `LeafletToolbar.Popup`.
+Library and plugin designers may want to provide application developers with simple toolbars exposing their plugins to users. Leaflet.toolbar makes this as easy as subclassing `LeafletToolbar.Control` or `LeafletToolbar.Popup`.
 
 Note that toolbar actions should subclass `LeafletToolbar.ToolbarAction`, which provides defaults for the action's sub-toolbar and toolbar icon and includes private methods for constructing the toolbar icon.
 
-When application developers using [`leaflet-draw-toolbar`] create a toolbar to expose drawing functionality to users, they need only write
+When application developers using [`leaflet-draw-toolbar`] instantiate a toolbar to expose drawing functionality to users, they need only write
 ```javascript
 new LeafletToolbar.DrawToolbar().addTo(map);
 ```
